@@ -167,7 +167,7 @@ Standard Python data science stack:
 
 ## What's in This Repo
 
-- `prompt.ipynb` - The full Jupyter notebook with all the code, analysis, and visualizations
+- `[prompt.ipynb](prompt.ipynb)` - The full Jupyter notebook with all the code, analysis, and visualizations
 - `data/coupons.csv` - The raw survey data (12,684 responses)
 - `images/` - Charts I generated:
   - Coupon type distribution
